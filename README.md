@@ -296,8 +296,8 @@ cotidiano y un instalador gráfico Calamares.
 | Terminal | XTerm personalizada |
 | Instalador | Calamares |
 | Imagen | ISO Hybrid Live |
-| Tamaño exacto | 955252736 bytes |
-| Tamaño aproximado | 955,25 MB |
+| Tamaño exacto | 981467136 bytes |
+| Tamaño aproximado | 981,47 MB |
 
 ### Características principales
 
@@ -356,8 +356,8 @@ la instalación y evaluación en máquinas virtuales.
 |---|---|
 | Procesador | AMD64 de 64 bits |
 | CPU | 2 núcleos o CPU virtuales |
-| RAM | 3 GB o más |
-| Disco para instalar | 20 GB |
+| RAM | 4 GB o más |
+| Disco para instalar | 25 GB |
 | Memoria gráfica en VirtualBox | 128 MB |
 | Controlador gráfico virtual | VMSVGA |
 | Medio de arranque | USB de 2 GB o superior, o ISO virtual |
@@ -425,9 +425,70 @@ instalación permanente.
 
 ### Descargar Dark Gold WM
 
-[Descargar ISO V2.2 — 955,25 MB](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v2.2.0/CaLvo.OS-v2.2-WM-i3-X11-amd64.iso)
+[Descargar ISO V2.2 — 981,47 MB](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v2.2.0/CaLvo.OS-v2.2-CalvoApps-InstallFix-amd64.iso)
 
 [Consultar publicación oficial](https://github.com/GalaxZaR911/calvo-os-desktop/releases/tag/v2.2.0)
+
+---
+
+<!-- CALVO-V22-FINAL-INICIO -->
+### V2.2 — Actualización final: CalvoStore, CalvoApps e InstallFix
+
+La edición principal WM mantiene i3/X11, Debian 13 Trixie AMD64 y la temática Dark Gold. Esta actualización sustituye la imagen anterior de V2.2; no es una cuarta versión.
+
+**[Descargar ISO actual — 981,47 MB](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v2.2.0/CaLvo.OS-v2.2-CalvoApps-InstallFix-amd64.iso)** · [SHA256](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v2.2.0/SHA256SUMS-InstallFix.txt)
+
+| Herramienta | Funcionalidad |
+|---|---|
+| Calamares | Instalación gráfica permanente; protección de `sudo` y de componentes necesarios durante la limpieza Live. |
+| CalvoStore 1.1 | Centro gráfico con 49 aplicaciones, 8 categorías y 8 CalvoPacks; instala bajo demanda desde los repositorios Debian. |
+| Motor APT | Actualización de índices, simulación de dependencias, confirmación, autorización y verificación posterior mediante dpkg. |
+| CalvoApps | Inventario de lanzadores gráficos reales, búsqueda y apertura de aplicaciones instaladas, incluso externas al catálogo. |
+| CalvoList / CalvoInfo | Consulta de aplicaciones, paquetes y versiones. |
+| CalvoOpen | Apertura por identificador de lanzador o herramienta de terminal compatible. |
+| CalvoFetch | Información del sistema con identidad Calvito. |
+| Rofi / Polybar / LightDM | Lanzador, barra de estado y gestión de sesiones. |
+| Firefox ESR / Thunar / XTerm | Navegación, archivos y terminal personalizada. |
+
+**Requisitos orientativos:** procesador AMD64, 2 CPU virtuales, 4 GB de RAM, disco virtual de 25 GB, VMSVGA con 128 MB de memoria gráfica en VirtualBox, red NAT o conexión a Internet para descargar aplicaciones. No son mínimos certificados. Arrancar en modo Live para probar el escritorio; instalar CaLvo.OS con Calamares y retirar la ISO para usar CalvoStore con instalaciones permanentes.
+
+| Atajo | Acción |
+|---|---|
+| Super + Enter | Terminal sin cabello |
+| Super + D | Rofi / menú de aplicaciones |
+| Super + T | CalvoStore |
+| Super + A | Mis aplicaciones (CalvoApps) |
+| Super + E | Thunar |
+| Super + B | Firefox ESR |
+| Super + P | Menú de energía |
+| Super + Shift + Q | Cerrar ventana activa |
+| Super + 1 a 4 | Cambiar espacio de trabajo |
+
+Super es la tecla Windows.
+
+```bash
+calvofetch
+calvostore
+calvoapps
+calvolist
+calvolist --packages
+calvolist firefox
+calvoopen firefox-esr
+calvoinfo firefox-esr
+```
+
+`calvolist` muestra los identificadores que acepta `calvoopen`. No todos los paquetes son aplicaciones ejecutables; los servicios y bibliotecas no se abren como programas gráficos.
+
+**CalvoPacks:** Esencial, Universitario, Programador, Full Stack, Ciberseguro, Creativo, Streamer y Técnico. Las aplicaciones de los packs se descargan cuando el usuario las solicita. Anki fue retirado al no contar con candidato en la auditoría de Trixie.
+
+**Limitaciones:** las instalaciones de CalvoStore se realizan en el sistema instalado, no en modo Live. La desinstalación desde CalvoStore es una simulación. Se verificó la compilación, el contenido y el plan de limpieza de la ISO; el desarrollador informó que la prueba posterior funcionó. No constituye una certificación de todo el catálogo ni de todos los equipos físicos.
+
+SHA256 de la ISO actual:
+
+```text
+5fc26fcf8b043e517bd5034b56586fe61f842b54e2f92880d5da10bb086c8b17
+```
+<!-- CALVO-V22-FINAL-FIN -->
 
 ---
 
@@ -447,9 +508,9 @@ instalación permanente.
 | Identidad Dark Gold completa | No | No | Sí |
 | CalvoFetch personalizado | No | No documentado | Sí |
 | Calamares | No | No | Sí |
-| Tamaño | 363,86 MB | 1.406,53 MB | 955,25 MB |
+| Tamaño | 363,86 MB | 1.406,53 MB | 981,47 MB |
 
-V2.2 reduce aproximadamente un 32,1 % el tamaño
+V2.2 reduce aproximadamente un 30,2 % el tamaño
 de la imagen respecto a First Desktop Alpha,
 a pesar de incorporar un instalador gráfico
 y nuevas personalizaciones.
@@ -462,7 +523,7 @@ y nuevas personalizaciones.
 |---|---:|---|
 | V0.1 Genesis | 363,86 MB | [ISO](https://github.com/GalaxZaR911/calvo-os/releases/download/v0.1.0-minimal/live-image-amd64.hybrid.iso) |
 | V0.2 First Desktop | 1.406,53 MB | [ISO](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v0.2.0-desktop-alpha/CaLvo.OS-desktop-amd64.iso) |
-| V2.2 Dark Gold WM | 955,25 MB | [ISO](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v2.2.0/CaLvo.OS-v2.2-WM-i3-X11-amd64.iso) |
+| V2.2 Dark Gold WM | 981,47 MB | [ISO](https://github.com/GalaxZaR911/calvo-os-desktop/releases/download/v2.2.0/CaLvo.OS-v2.2-CalvoApps-InstallFix-amd64.iso) |
 
 Los tamaños se expresan en unidades decimales.
 
@@ -476,8 +537,8 @@ Los tamaños se expresan en unidades decimales.
 
 1. Descargar la imagen ISO.
 2. Crear una nueva máquina virtual Linux Debian de 64 bits.
-3. Asignar 3 GB de RAM y 2 CPU virtuales.
-4. Crear un disco virtual de 20 GB.
+3. Asignar 4 GB de RAM y 2 CPU virtuales.
+4. Crear un disco virtual de 25 GB.
 5. Seleccionar la ISO como medio de arranque.
 6. Iniciar la máquina virtual.
 7. Probar CaLvo.OS en modo Live.
@@ -524,19 +585,19 @@ a2739c0c0ce9f6ec0fa8f6826af02cf233eb219241394b4f8f3d769d78807955
 ### V2.2 Dark Gold WM
 
 ```text
-f2b4d9fa0984b4bb9470f2b5d6724e3a451541e5fe17a771e999e4f6d380f84d
+5fc26fcf8b043e517bd5034b56586fe61f842b54e2f92880d5da10bb086c8b17
 ```
 
 ### Comprobar desde Linux
 
 ```bash
-sha256sum CaLvo.OS-v2.2-WM-i3-X11-amd64.iso
+sha256sum CaLvo.OS-v2.2-CalvoApps-InstallFix-amd64.iso
 ```
 
 ### Comprobar desde Windows PowerShell
 
 ```powershell
-Get-FileHash .\CaLvo.OS-v2.2-WM-i3-X11-amd64.iso -Algorithm SHA256
+Get-FileHash .\CaLvo.OS-v2.2-CalvoApps-InstallFix-amd64.iso -Algorithm SHA256
 ```
 
 El resultado debe coincidir con el código
